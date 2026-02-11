@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script defer src="Lesson39A.js"></script>
+    <title>Lesson 39A</title>
+</head>
+
+<body id="body" class="w-full h-full bg-gray-300 min-h-screen text-white select-none">
+
+    <div class="max-w-[1440px] mx-auto w-full min-h-screen">
+
+        <nav class="w-full bg-white p-4 shadow-md mb-8 flex justify-center">
+            <h1 class="text-4xl font-bold text-center mb-4 text-black hover:cursor-pointer">Product Gallery</h1>
+        </nav>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 max-w-7xl mx-auto">
+
+            <!-- Canon Camera Card -->
+            <div id="product-1"
+                class="rounded-xl bg-white flex flex-col p-4 border-3 border-slate-500 shadow-md hover:cursor-pointer hover:shadow-2xl hover:scale-105 transition-all duration-300">
+                <div class="w-full h-50 flex items-center justify-center overflow-hidden mb-3">
+                    <img class="max-h-full max-w-full object-contain" src="https://cdn.supercommerce.io/kareem/uploads/1603796831_1558260-1649788878.jpg" alt="Canon Camera">
+                </div>
+                <h2 class="text-black font-medium mt-3">
+                    Canon Camera, which is perfect ...
+                    <span id="price" class="text-gray-500">$499.99</span>
+                </h2>
+                <button
+                    class="add-to-cart bg-white font-semibold text-slate-800 py-2 mt-3 rounded-lg border border-orange-400 hover:bg-orange-500 hover:text-white hover:cursor-pointer active:scale-95 transition-all duration-300">
+                    Add to Cart
+                </button>
+            </div>
+
+            <!-- DualSense Controller Card -->
+            <div id="product-2"
+                class="rounded-xl bg-white flex flex-col p-4 border-3 border-slate-500 shadow-md hover:cursor-pointer hover:shadow-2xl hover:scale-105 transition-all duration-300">
+                <div class="w-full h-50 flex items-center justify-center overflow-hidden mb-3">
+                    <img class="max-h-full max-w-full object-contain" src="https://m.media-amazon.com/images/I/61GNEp3auhL._AC_UF1000,1000_QL80_.jpg" alt="DualSense Controller">
+                </div>
+                <h2 class="text-black font-medium mt-3">
+                    DualSense Controller for PS5 ...
+                    <span class="text-gray-500">$69.99</span>
+                </h2>
+                <button
+                    class="add-to-cart bg-white font-semibold text-slate-800 py-2 mt-3 rounded-lg border border-orange-400 hover:bg-orange-500 hover:text-white hover:cursor-pointer active:scale-95 transition-all duration-300">
+                    Add to Cart
+                </button>
+            </div>
+
+            <!-- DualShock Card -->
+            <div id="product-3"
+                class="rounded-xl bg-white flex flex-col p-4 border-3 border-slate-500 shadow-md hover:cursor-pointer hover:shadow-2xl hover:scale-105 transition-all duration-300">
+                <div class="w-full h-50 flex items-center justify-center overflow-hidden mb-3">
+                    <img class="max-h-full max-w-full object-contain" src="https://m.media-amazon.com/images/I/6115gjpXxvL._AC_UF894,1000_QL80_.jpg" alt="DualShock Controller">
+                </div>
+                <h2 class="text-black font-medium mt-3">
+                    DualShock Wireless Controller ...
+                    <span class="text-gray-500">$59.99</span>
+                </h2>
+                <button id="addBasket"
+                    class="add-to-cart bg-white font-semibold text-slate-800 py-2 mt-3 rounded-lg border border-orange-400 hover:bg-orange-500 hover:text-white hover:cursor-pointer active:scale-95 transition-all duration-300">
+                    Add to Cart
+                </button>
+            </div>
+
+            <!-- Shampoo Card -->
+            <div id="product-4"
+                class="rounded-xl bg-white flex flex-col p-4 border-3 border-slate-500 shadow-md hover:cursor-pointer hover:shadow-2xl hover:scale-105 transition-all duration-300">
+                <div class="w-full h-50 flex items-center justify-center overflow-hidden mb-3">
+                    <img class="max-h-full max-w-full object-contain" src="https://images.rawpixel.com/image_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTExL3BmLXMxMDgtcG0tNDExMy1tb2NrdXAuanBn.jpg"
+                        alt="Shampoo">
+                </div>
+                <h2 class="text-black font-medium mt-3">
+                    Nourishing For Hair Shampoo ...
+                    <span class="text-gray-500">$14.99</span>
+                </h2>
+                <button
+                    class="add-to-cart bg-white font-semibold text-slate-800 py-2 mt-3 rounded-lg border border-orange-400 hover:bg-orange-500 hover:text-white hover:cursor-pointer active:scale-95 transition-all duration-300">
+                    Add to Cart
+                </button>
+            </div>
+
+            <!-- Headphone Card -->
+            <div id="product-5"
+                class="rounded-xl bg-white flex flex-col p-4 border-3 border-slate-500 shadow-md hover:cursor-pointer hover:shadow-2xl hover:scale-105 transition-all duration-300">
+                <div class="w-full h-50 flex items-center justify-center overflow-hidden mb-3">
+                    <img class="max-h-full max-w-full object-contain" src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8cHJvZHVjdCUyMGltYWdlfGVufDB8fDB8fHww"
+                        alt="Headphone">
+                </div>
+                <h2 class="text-black font-medium mt-3">
+                    Premium Over-Ear Headphones ...
+                    <span class="text-gray-500">$89.99</span>
+                </h2>
+                <button
+                    class="add-to-cart bg-white font-semibold text-slate-800 py-2 mt-3 rounded-lg border border-orange-400 hover:bg-orange-500 hover:text-white hover:cursor-pointer active:scale-95 transition-all duration-300">
+                    Add to Cart
+                </button>
+            </div>
+
+            <!-- Perfume Card -->
+            <div id="product-6"
+                class="rounded-xl bg-white flex flex-col p-4 border-3 border-slate-500 shadow-md hover:cursor-pointer hover:shadow-2xl hover:scale-105 transition-all duration-300">
+                <div class="w-full h-50 flex items-center justify-center overflow-hidden mb-3">
+                    <img class="max-h-full max-w-full object-contain" src="https://dxbperfume.co.uk/cdn/shop/files/eptheocean1.jpg?v=1753361894&width=2048" alt="Perfume">
+                </div>
+                <h2 class="text-black font-medium mt-3">
+                    Ocean Breeze Eau de Parfum ...
+                    <span class="text-gray-500">$39.99</span>
+                </h2>
+                <button
+                    class="add-to-cart bg-white font-semibold text-slate-800 py-2 mt-3 rounded-lg border border-orange-400 hover:bg-orange-500 hover:text-white hover:cursor-pointer active:scale-95 transition-all duration-300">
+                    Add to Cart
+                </button>
+            </div>
+
+            <!-- Sport Shoes Card -->
+            <div id="product-7"
+                class="rounded-xl bg-white flex flex-col p-4 border-3 border-slate-500 shadow-md hover:cursor-pointer hover:shadow-2xl hover:scale-105 transition-all duration-300">
+                <div class="w-full h-50 flex items-center justify-center overflow-hidden mb-3">
+                    <img class="max-h-full max-w-full object-contain" src="https://d2v5dzhdg4zhx3.cloudfront.net/web-assets/images/storypages/primary/ProductShowcasesampleimages/JPEG/Product+Showcase-1.jpg"
+                        alt="Sport Shoes">
+                </div>
+                <h2 class="text-black font-medium mt-3">
+                    Lightweight Nike Sport Shoes ...
+                    <span class="text-gray-500">$59.99</span>
+                </h2>
+                <button
+                    class="add-to-cart bg-white font-semibold text-slate-800 py-2 mt-3 rounded-lg border border-orange-400 hover:bg-orange-500 hover:text-white hover:cursor-pointer active:scale-95 transition-all duration-300">
+                    Add to Cart
+                </button>
+            </div>
+
+            <!-- Drink Bottle Card -->
+            <div id="product-8"
+                class="rounded-xl bg-white flex flex-col p-4 border-3 border-slate-500 shadow-md hover:cursor-pointer hover:shadow-2xl hover:scale-105 transition-all duration-300">
+                <div class="w-full h-50 flex items-center justify-center overflow-hidden mb-3">
+                    <img class="max-h-full max-w-full object-contain" src="https://www.befunky.com/images/wp/wp-2018-08-product-photography-18.jpg?auto=avif,webp&format=jpg&width=944"
+                        alt="Drink Bottle">
+                </div>
+                <h2 class="text-black font-medium mt-3">
+                    Stainless Steel Drink Bottle ...
+                    <span class="text-gray-500">$19.99</span>
+                </h2>
+                <button
+                    class="add-to-cart bg-white font-semibold text-slate-800 py-2 mt-3 rounded-lg border border-orange-400 hover:bg-orange-500 hover:text-white hover:cursor-pointer active:scale-95 transition-all duration-300">
+                    Add to Cart
+                </button>
+
+            </div>
+            
+
+            <div class="bg-white mb-5 rounded-xl p-4 flex flex-col items-center justify-center border-3 border-slate-500 shadow-lg">
+                <p class="text-black text-xl font-medium mt-3">Complete Order</p>
+                
+                <div class="flex gap-3 mt-3">
+                    <button id="complete-order" class="bg-green-500 text-white py-2 px-4 rounded-lg">
+                        Complete Order
+                    </button>
+                    <button id="toggle-basket" class="bg-blue-500 text-white py-2 px-4 rounded-lg">
+                        Show/Hide Basket
+                    </button>
+                </div>
+
+                <ul id="basket-list" class="mt-4 text-black list-disc pl-6 hidden">
+                    <!-- JS will append <li> items here -->
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
+
+<!-- 1. product, Canon camer: https://cdn.supercommerce.io/kareem/uploads/1603796831_1558260-1649788878.jpg  -->
+<!-- 2. product: https://m.media-amazon.com/images/I/61GNEp3auhL._AC_UF1000,1000_QL80_.jpg -->
+<!-- 3. product: https://m.media-amazon.com/images/I/6115gjpXxvL._AC_UF894,1000_QL80_.jpg -->
+<!-- 4. product: https://images.rawpixel.com/image_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTExL3BmLXMxMDgtcG0tNDExMy1tb2NrdXAuanBn.jpg -->
+<!-- 5. product: https://images.unsplash.com/photo-1505740420928-5e560c06d30e?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8cHJvZHVjdCUyMGltYWdlfGVufDB8fDB8fHww -->
+<!-- 6. product: https://dxbperfume.co.uk/cdn/shop/files/eptheocean1.jpg?v=1753361894&width=2048 -->
+<!-- 7. product: https://d2v5dzhdg4zhx3.cloudfront.net/web-assets/images/storypages/primary/ProductShowcasesampleimages/JPEG/Product+Showcase-1.jpg -->
+<!-- 8. product: https://www.befunky.com/images/wp/wp-2018-08-product-photography-18.jpg?auto=avif,webp&format=jpg&width=944 -->
